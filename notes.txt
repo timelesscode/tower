@@ -1,0 +1,11 @@
+towers get bigger when they level up to distinghuish easily 
+bigger life meter
+hold spacebar to speed up x3 again to deactivate
+towers can earn badges for accumilating kills in combo which auto level them as well
+introduce a melee tower that has a small radius but does alot of damage
+write a small story with simple comic book/visual novel cut scenes every 5 waves to introduce the new land 
+6 total cutscenes 1 intro and 1 every 5 waves when the background and enemies change a cut scene will preceed the context of what is going on and a outro 
+write code to use custom art and music but comment it out for now
+art contains jpg atlass for enemy, character selection, buying houses, powerups, also lv1,lv2, lv2-2, lv3, lv4 are the backgrounds that transition every 4 levels.
+short story about freindship over power
+add ps5 and xbox controls
